@@ -1,5 +1,5 @@
 Welcome to the GYM wiki!
 
-gym stands for : **G**AMA for **Y**ou and **M**e, i.e., is for non computer-scientists and non-programmers; for social scientists or agent-based modelling enthusiasts with some basic skills in programming. 
+gym stands for : **G**AMA for **Y**ou and **M**e, i.e., for non computer-scientists and non-programmers; for social scientists or agent-based modelling enthusiasts with some basic skills in programming. 
 
 This wiki will contain a list of how-to recipes for [GAMA](https://github.com/gama-platform). These few recipes are for getting you started with GAMA in no time.The idea of this wiki is to help non computer scientists quickly develop basic skills in GAMA.
