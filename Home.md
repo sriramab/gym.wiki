@@ -1,4 +1,4 @@
-Welcome to the GYM wiki!
+# Welcome to the GYM wiki!
 
 gym stands for : GAMA for You and Me, i.e., for non computer-scientists and non-programmers; for social scientists or agent-based modelling enthusiasts with some basic skills in programming.
 
