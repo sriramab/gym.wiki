@@ -1,6 +1,6 @@
 Add-ons
 
-We will add a plugin that will allow us to interact with our computer system (explorer or finder / command prompt or terminal). This will be useful as you will see later in the recipes. The add-on we are going to add is called 'start explorer'. 
+We will add a plugin that will allow us to interact with our computer system for example: explorer and command prompt on windows / finder and terminal on macOS. This plugin will be useful as you will see later in the recipes. The plugin we are going to add is called 'start explorer'. 
 
 To install it, click on menubar Help>>Install New Software
 
