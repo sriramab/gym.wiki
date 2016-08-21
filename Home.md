@@ -4,7 +4,7 @@ gym stands for : **G**AMA for **Y**ou and **M**e,
 
 i.e., for non computer-scientists and non-programmers; for social scientists or agent-based modelling enthusiasts with some basic skills in programming.
 
-This wiki will contain a list of how-to recipes for [GAMA](https://github.com/gama-platform/gama/wiki). These few recipes are for getting you started with GAMA in no time.The idea of this wiki is to help non computer scientists quickly develop basic skills in GAMA.
+This wiki will contain a list of how-to recipes for [GAMA](http://gama-platform.org/). These few recipes are for getting you started with GAMA in no time.The idea of this wiki is to help non computer scientists quickly develop basic skills in GAMA.
 
 All the recipes, for now, are based on use of GAMA on a Apple macOS computer, but for the basics of GAMA it should not really matter.
 
