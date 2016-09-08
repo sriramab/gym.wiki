@@ -9,3 +9,5 @@ This wiki will contain a list of how-to recipes for [GAMA](http://gama-platform.
 All the recipes, for now, are based on use of GAMA on a Apple macOS computer, but for the basics of GAMA it should not really matter.
 
 Good luck !
+
+Note: Manuals prepared by Benouit and GAMA Team
