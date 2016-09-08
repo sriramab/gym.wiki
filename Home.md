@@ -10,4 +10,4 @@ All the recipes, for now, are based on use of GAMA on a Apple macOS computer, bu
 
 Good luck !
 
-Note: Manuals prepared by Benouit and GAMA Team
+Note: Manuals prepared by Benoit Gaudou @benoitgaudou and GAMA Team
