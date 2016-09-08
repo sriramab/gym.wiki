@@ -1,3 +1,3 @@
-+ [GAML Cheat Sheet](https://c1fb173c-a-62cb3a1a-s-sites.googlegroups.com/site/benoitgaudou/teaching/gama-exercices/MementoAlgoGAML.pdf?attachauth=ANoY7cq-iAcwZ5ZPRvAedp96z-Bnw8Rak0K_IKD8G-z67S1gDxDzMSj4tXnZMbdGZIUcbmh51FMHzhHt7tiJ1MMCG7tAVPNYBSR9NyvQSzacdYHxEw7JA25GG7IllQ0yW4D0wd1ieiEe90cu8w4D3cdawsx-iZk5QQwd-_ZkKRsR-64q_khg6GL9hXDmlAcirtesMwISl6OsHQOwj5pumvmcU8WgaPsTF1EO9H03hHPdxWaeDvwjA-BVSsN8at9TL8B0i7SWShHn&attredirects=0)
++ [GAML Cheat Sheet](https://github.com/sriramab/gym/blob/localwiki/GAMA%20cheat%20sheet.pdf)
 
 + [GAML Manual](http://51.255.46.42/gm_wiki/resources/pdf/docGAMAv17.pdf)
