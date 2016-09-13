@@ -4,21 +4,22 @@ Self and Myself are two pseudo variables that would confuse you in the beginning
 
 Consider this example:
 
-`> species aa{`
-`> 	int a;`
-`> 	init{`
-`> 		ask bb{`
-`> 			myself.a<-self.k;`
-`> 		}`
-`> 	}`
-`> 	aspect d{`
-`> 		draw shape color:#green;`
-`> 	}`
-`> }`
+species aa{  
+	int a;  
+	init{  
+		ask bb{  
+			myself.a<-self.k;  
+		}  
+	}  
+	aspect d{  
+		draw shape color:#green;  
+	}  
+}  
 
-`> species bb{`
-`> 	int k<-0;`
-`> 	aspect d{`
-`> 		draw shape color:#red;`
-`> 	}`
-`> }`
+species bb{  
+	int k<-0;  
+	aspect d{  
+		draw shape color:#red;  
+	}  
+}
+
