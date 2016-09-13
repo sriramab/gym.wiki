@@ -8,6 +8,8 @@ This wiki will contain a list of how-to recipes for [GAMA](http://gama-platform.
 
 All the recipes, for now, are based on use of GAMA on a Apple macOS computer, but for the basics of GAMA it should not really matter.
 
+GAMA comes in two versions: developer version and a standalone version. All this wiki refers only to the standalone version.
+
 Good luck !
 
 Note: Manuals prepared by Benoit Gaudou @benoitgaudou and GAMA Team
