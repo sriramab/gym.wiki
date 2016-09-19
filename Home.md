@@ -24,6 +24,6 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 | [handling CSV](https://github.com/sriramab/gym/wiki/6.-Read-Write-CSV) |  
 | [Reflexes and Actions](https://github.com/sriramab/gym/wiki/7.-Reflex,-Action-or-Train,-Taxi) |  
 | [self and myself](https://github.com/sriramab/gym/wiki/8.-self-and-myself) |  
-| Import and export shape files | 
-| Import and export shape files | 
-| Asking Questions | 
+| Import and export shape files |   
+| Import and export shape files |   
+| Asking Questions |   
