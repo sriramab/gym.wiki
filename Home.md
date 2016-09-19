@@ -26,4 +26,4 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 | [Import and export CSV files ](https://github.com/sriramab/gym/wiki/8.-Read-Write-CSV) |  
 | Import and export shape files |   
 | Import and export Project files |   
-| Asking Questions |   
+| [Asking Questions] (https://github.com/sriramab/gym/wiki/11.-Asking-questions) |   
