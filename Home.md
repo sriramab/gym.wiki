@@ -13,3 +13,7 @@ GAMA comes in two versions: developer version and a standalone version. All this
 Good luck !
 
 Note: Manuals prepared by Benoit Gaudou @benoitgaudou and GAMA Team
+
+TOC
+
+| [Install] (https://github.com/sriramab/gym/wiki/1.-Install)|
