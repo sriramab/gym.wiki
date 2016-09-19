@@ -21,9 +21,9 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 | [User Interface](https://github.com/sriramab/gym/wiki/3.-User-Interface) |  
 | [Create a Project and a Model] (https://github.com/sriramab/gym/wiki/4.-Create-a-Model) |  
 | [Hello World](https://github.com/sriramab/gym/wiki/5.-Hello-World) |  
-| [handling CSV](https://github.com/sriramab/gym/wiki/6.-Read-Write-CSV) |  
 | [Reflexes and Actions](https://github.com/sriramab/gym/wiki/7.-Reflex,-Action-or-Train,-Taxi) |  
 | [self and myself](https://github.com/sriramab/gym/wiki/8.-self-and-myself) |  
+| [Import and export CSV files ](https://github.com/sriramab/gym/wiki/6.-Read-Write-CSV) |  
 | Import and export shape files |   
 | Import and export Project files |   
 | Asking Questions |   
