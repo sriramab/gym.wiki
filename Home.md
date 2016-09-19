@@ -25,5 +25,5 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 | [Reflexes and Actions](https://github.com/sriramab/gym/wiki/7.-Reflex,-Action-or-Train,-Taxi) |  
 | [self and myself](https://github.com/sriramab/gym/wiki/8.-self-and-myself) |  
 | Import and export shape files |   
-| Import and export shape files |   
+| Import and export Project files |   
 | Asking Questions |   
