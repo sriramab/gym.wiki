@@ -19,7 +19,7 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 | [Install ] (https://github.com/sriramab/gym/wiki/1.-Install) |  
 | [Addons and Github](https://github.com/sriramab/gym/wiki/2.-Addons-&--Github) |  
 | [User Interface](https://github.com/sriramab/gym/wiki/3.-User-Interface) |  
-| [Create a Model] (https://github.com/sriramab/gym/wiki/4.-Create-a-Model) |  
+| [Create a Project and a Model] (https://github.com/sriramab/gym/wiki/4.-Create-a-Model) |  
 | [Hello World](https://github.com/sriramab/gym/wiki/5.-Hello-World) |  
 | [handling CSV](https://github.com/sriramab/gym/wiki/6.-Read-Write-CSV) |  
 | [Reflexes and Actions](https://github.com/sriramab/gym/wiki/7.-Reflex,-Action-or-Train,-Taxi) |  
