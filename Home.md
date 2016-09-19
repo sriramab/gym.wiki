@@ -16,6 +16,6 @@ Note: Manuals prepared by Benoit Gaudou @benoitgaudou and GAMA Team
 
 TOC
 
-| [Install ] (https://github.com/sriramab/gym/wiki/1.-Install)|
-| [Addons and Github](https://github.com/sriramab/gym/wiki/2.-Addons-&--Github) |
-| [User Interface](https://github.com/sriramab/gym/wiki/3.-User-Interface)|
+| [Install ] (https://github.com/sriramab/gym/wiki/1.-Install)|  
+| [Addons and Github](https://github.com/sriramab/gym/wiki/2.-Addons-&--Github) |  
+| [User Interface](https://github.com/sriramab/gym/wiki/3.-User-Interface)|  
