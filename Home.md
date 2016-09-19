@@ -14,7 +14,7 @@ Good luck !
 
 Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and GAMA Team
 
-TOC
+### TOC - Basic 10
 
 | [Install ] (https://github.com/sriramab/gym/wiki/1.-Install) |  
 | [Addons and Github](https://github.com/sriramab/gym/wiki/2.-Addons-&--Github) |  
