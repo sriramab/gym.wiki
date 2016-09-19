@@ -16,11 +16,11 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 TOC
 
-| [Install ] (https://github.com/sriramab/gym/wiki/1.-Install)|  
+| [Install ] (https://github.com/sriramab/gym/wiki/1.-Install) |  
 | [Addons and Github](https://github.com/sriramab/gym/wiki/2.-Addons-&--Github) |  
-| [User Interface](https://github.com/sriramab/gym/wiki/3.-User-Interface)|  
-|[Create a Model] (https://github.com/sriramab/gym/wiki/4.-Create-a-Model) |  
-|[Hello World](https://github.com/sriramab/gym/wiki/5.-Hello-World)|  
-|[handling CSV](https://github.com/sriramab/gym/wiki/6.-Read-Write-CSV)|  
-|[Reflexes and Actions](https://github.com/sriramab/gym/wiki/7.-Reflex,-Action-or-Train,-Taxi)|  
-|[self and myself](https://github.com/sriramab/gym/wiki/8.-self-and-myself)|  
+| [User Interface](https://github.com/sriramab/gym/wiki/3.-User-Interface) |  
+| [Create a Model] (https://github.com/sriramab/gym/wiki/4.-Create-a-Model) |  
+| [Hello World](https://github.com/sriramab/gym/wiki/5.-Hello-World) |  
+| [handling CSV](https://github.com/sriramab/gym/wiki/6.-Read-Write-CSV) |  
+| [Reflexes and Actions](https://github.com/sriramab/gym/wiki/7.-Reflex,-Action-or-Train,-Taxi) |  
+| [self and myself](https://github.com/sriramab/gym/wiki/8.-self-and-myself) |  
