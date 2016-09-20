@@ -4,4 +4,4 @@
 
 + [ Basic 10 ] (https://github.com/sriramab/gym/wiki#toc---basic-10)
 
-+ [ Intermediate 10] (https://github.com/sriramab/gym/wiki#toc---basic-10)
++ [ GAML 10] (https://github.com/sriramab/gym/wiki#toc---basic-10)
