@@ -30,6 +30,6 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 ### TOC - GAML 10 
 
-❗  work in progress
+❗  work in progress  
 | [Reflexes and Actions](https://github.com/sriramab/gym/wiki/6.-Reflex-Action-Train-Taxi) |  
 | [self and myself](https://github.com/sriramab/gym/wiki/7.-self-and-myself) |  
