@@ -29,4 +29,6 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 | [Asking Questions] (https://github.com/sriramab/gym/wiki/11.-Asking-questions) |   
 
 
-### TOC - GAML 10 - work in progress
+### TOC - GAML 10 
+
+❗  work in progress
