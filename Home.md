@@ -92,4 +92,4 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 + to get a specific file from another branch "locally":
 
-> git checkout master path/to/fileName.extension
+> git checkout branchName --  path/to/fileName.extension
