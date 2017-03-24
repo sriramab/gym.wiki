@@ -74,7 +74,7 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 + to checkout (download) a specific branch from remote 
 
-> git checkout branch_name
+> git fetch origin branch-name
 
 + if you do not have the branch in your local repo: first fetch from remote remote_branch to your local_branch (this will be created); then use checkout to bring from remote_branch to local_branch of the same name (preferably) 
 
