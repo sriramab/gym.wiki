@@ -39,7 +39,7 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 | [ Initializing Agents] |  
 
 
-# Git commands
+## Git commands
 
 
 + to add a folder within git repo
@@ -58,7 +58,7 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 > git push origin master
 
-# working with remote branches
+### working with remote branches
 
 + to see branches on remote repo
 
