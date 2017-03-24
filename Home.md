@@ -85,3 +85,7 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 + push to a specific branch on the remote. current branch will be pushed to remote branch of same name.
 
 > git push  REMOTENAME BRANCHNAME
+
++ to get a specific file from another branch
+
+> git checkout origin/source_branch path/to/fileName
