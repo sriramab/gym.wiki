@@ -87,7 +87,7 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 > git fetch remote remote_branch:local_branch
 
-> git checkout lbranch
+> git checkout local_branch
 
 + push to a specific branch on the remote. current branch will be pushed to remote branch of same name.
 
