@@ -86,6 +86,10 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 > git push  REMOTENAME BRANCHNAME
 
-+ to get a specific file from another branch, the -- means: what follows is a file and not a folder
++ to get a specific file from another *(remote)* branch, the -- means: what follows is a file and not a folder
 
-> git checkout origin/source_branch -- path/to/fileName
+> git checkout origin/source_branch -- path/to/fileName.extension
+
++ to get a specific file from another branch "locally":
+
+> git checkout master path/to/fileName.extension
