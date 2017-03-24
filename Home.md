@@ -41,12 +41,19 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 ## Git commands
 
++ to clone a github repo
+
+> git clone webadress.git
+
++ to add a file within git repo
+
+> git add fileName
 
 + to add a folder within git repo
 
 > git add folderName
 
-+ to add all files 
++ to add all files/ all changes
 
 > git add . 
 
@@ -54,31 +61,31 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 > git commit -m " message" 
 
-+ to push, origin refers to remote repo, then followed by your local branch
++ to push, origin refers to remote github repo, then followed by your github branch
 
-> git push origin master
+> git push origin github_branchName
 
 ### working with remote branches
 
-+ to see branches on remote repo
++ to see all branches on remote repo
 
 > git branch -r
 
-+ to see branches on your local repo
++ to see all branches on your local repo
 
 > git branch -a
 
-+ to checkout all branches on the remote 
++ to checkout all branches on the remote repo
 
 > git fetch origin 
 
-+ to checkout (download) a specific branch from remote 
++ to (download) a specific branch from remote repo
 
 > git fetch origin branch-name
 
 + if you do not have the branch in your local repo: first fetch from remote remote_branch to your local_branch (this will be created); then use checkout to bring from remote_branch to local_branch of the same name (preferably) 
 
-> git fetch remote branch:lbranch
+> git fetch remote remote_branch:local_branch
 
 > git checkout lbranch
 
