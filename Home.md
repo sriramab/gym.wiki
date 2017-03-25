@@ -89,11 +89,13 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 ` git checkout local_branch`
 
-### Push commands
+### Push commands ( to send changes to github )
 
 + push to a specific branch on the remote. current branch will be pushed to remote branch of same name.
 
-` git push  REMOTENAME BRANCHNAME`
+` git push  REMOTENAME BRANCHNAME` or
+
+` git push origin srirama ` where srirama is a branch on github repo
 
 ### getting a single file from repo or branch 
 
