@@ -39,35 +39,33 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 | [ Initializing Agents] |  
 
 
-## Git commands
+### TOC - Git commands
 
 + to clone a github repo
 
 > git clone webadress.git
 
-+ to add a file within git repo
++ to add a file within local git repo
 
 > git add fileName
 
-+ to add a folder within git repo
++ to add a folder within local git repo
 
 > git add folderName
 
-+ to add all files/ all changes
++ to add all files/ all changes to local git repo
 
 > git add . 
 
-+ to commit 
++ to commit to local git repo
 
 > git commit -m " message" 
 
-+ to push, origin refers to remote github repo, then followed by your github branch
++ to push, origin refers to remote github repo, then followed by your branch on github 
 
 > git push origin github_branchName
 
-### working with remote branches
-
-+ to see all branches on remote repo
++ to see all branches on remote repo ( = github repo)
 
 > git branch -r
 
@@ -83,15 +81,21 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 > git fetch origin branch-name
 
-+ if you do not have the branch in your local repo: first fetch from remote remote_branch to your local_branch (this will be created); then use checkout to bring from remote_branch to local_branch of the same name (preferably) 
++ if you do not have the branch in your local repo: first fetch from remote remote_branch to your local_branch (this local_branch will be created);  
 
 > git fetch remote remote_branch:local_branch
 
++ then use checkout to bring from remote_branch to local_branch of the same name (preferably)
+
 > git checkout local_branch
+
+### Push commands
 
 + push to a specific branch on the remote. current branch will be pushed to remote branch of same name.
 
 > git push  REMOTENAME BRANCHNAME
+
+### getting a single file from repo or branch 
 
 + to get a specific file from another *(remote)* branch, the -- means: what follows is a file and not a folder
 
