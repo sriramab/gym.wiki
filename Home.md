@@ -45,11 +45,11 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
  `git clone webadress.git`
 
-+ to add a file within local git repo
++ to add a file to your local git repo
 
 ` git add fileName`
 
-+ to add a folder within local git repo
++ to add a folder to your local git repo
 
 ` git add folderName`
 
