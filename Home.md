@@ -47,60 +47,60 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 + to add a file within local git repo
 
-> git add fileName
+` git add fileName`
 
 + to add a folder within local git repo
 
-> git add folderName
+` git add folderName`
 
 + to add all files/ all changes to local git repo
 
-> git add . 
+` git add . `
 
 + to commit to local git repo
 
-> git commit -m " message" 
+` git commit -m " message" `
 
 + to push, origin refers to remote github repo, then followed by your branch on github 
 
-> git push origin github_branchName
+` git push origin github_branchName`
 
 + to see all branches on remote repo ( = github repo)
 
-> git branch -r
+` git branch -r`
 
 + to see all branches on your local repo
 
-> git branch -a
+` git branch -a`
 
 + to checkout all branches on the remote repo
 
-> git fetch origin 
+` git fetch origin `
 
 + to (download) a specific branch from remote repo
 
-> git fetch origin branch-name
+` git fetch origin branch-name`
 
 + if you do not have the branch in your local repo: first fetch from remote remote_branch to your local_branch (this local_branch will be created);  
 
-> git fetch remote remote_branch:local_branch
+` git fetch remote remote_branch:local_branch`
 
 + then use checkout to bring from remote_branch to local_branch of the same name (preferably)
 
-> git checkout local_branch
+` git checkout local_branch`
 
 ### Push commands
 
 + push to a specific branch on the remote. current branch will be pushed to remote branch of same name.
 
-> git push  REMOTENAME BRANCHNAME
+` git push  REMOTENAME BRANCHNAME`
 
 ### getting a single file from repo or branch 
 
 + to get a specific file from another *(remote)* branch, the -- means: what follows is a file and not a folder
 
-> git checkout origin/source_branch -- path/to/fileName.extension
+` git checkout origin/source_branch -- path/to/fileName.extension`
 
 + to get a specific file from another branch "locally":
 
-> git checkout branchName --  path/to/fileName.extension
+` git checkout branchName --  path/to/fileName.extension`
