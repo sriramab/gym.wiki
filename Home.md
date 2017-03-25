@@ -43,7 +43,7 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 + to clone a github repo
 
-> git clone webadress.git
+ `git clone webadress.git`
 
 + to add a file within local git repo
 
