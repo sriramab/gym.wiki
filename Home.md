@@ -97,7 +97,7 @@ Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and 
 
 ` git push origin srirama ` where srirama is a branch on github repo
 
-### getting a single file from repo or branch 
+### getting a single file from repo_branch or local_branch into your active branch
 
 + to get a specific file from another *(remote)* branch, the -- means: what follows is a file and not a folder
 
