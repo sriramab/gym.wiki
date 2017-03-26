@@ -12,20 +12,20 @@ GAMA comes in two versions: developer version and a standalone version. All this
 
 Good luck !
 
-Note: Manuals prepared by [Benoit Gaudou] (https://github.com/benoitgaudou) and GAMA Team
+Note: Manuals prepared by [Benoit Gaudou](https://github.com/benoitgaudou) and GAMA Team
 
 ### TOC - Basic 10
 
-| [Install ] (https://github.com/sriramab/gym/wiki/1.-Install) |  
+| [Install ](https://github.com/sriramab/gym/wiki/1.-Install) |  
 | [Addons and Github](https://github.com/sriramab/gym/wiki/2.-Addons-&--Github) |  
 | [User Interface](https://github.com/sriramab/gym/wiki/3.-User-Interface) |  
-| [Create a Project and a Model] (https://github.com/sriramab/gym/wiki/4.-Create-a-Model) |  
+| [Create a Project and a Model](https://github.com/sriramab/gym/wiki/4.-Create-a-Model) |  
 | [Hello World](https://github.com/sriramab/gym/wiki/5.-Hello-World) |  
 | [Import and export CSV files ](https://github.com/sriramab/gym/wiki/8.-Read-Write-CSV) |  
 | Import and export shape files |   
 | Import and export Project files |   
-| [Asking Questions] (https://github.com/sriramab/gym/wiki/11.-Asking-questions) |  
-| [Reporting Problems] (https://github.com/sriramab/gym/wiki/11.-Asking-questions) |   
+| [Asking Questions](https://github.com/sriramab/gym/wiki/11.-Asking-questions) |  
+| [Reporting Problems](https://github.com/sriramab/gym/wiki/11.-Asking-questions) |   
 
 
 ### TOC - GAML 10 
