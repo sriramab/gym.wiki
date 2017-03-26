@@ -4,8 +4,8 @@
 
 + [GAML Manual](http://51.255.46.42/gm_wiki/resources/pdf/docGAMAv17.pdf)
 
-+ [ Basic 10 ] (https://github.com/sriramab/gym/wiki#toc---basic-10)
++ [ Basic 10 ](https://github.com/sriramab/gym/wiki#toc---basic-10)
 
-+ [ GAML 10] (https://github.com/sriramab/gym/wiki#toc---basic-10)
++ [ GAML 10](https://github.com/sriramab/gym/wiki#toc---basic-10)
 
-+ [Git Cheat Sheet] (https://github.com/sriramab/gym/blob/localwiki/git_cheat_sheet.pdf)
++ [Git Cheat Sheet](https://github.com/sriramab/gym/blob/localwiki/git_cheat_sheet.pdf)
