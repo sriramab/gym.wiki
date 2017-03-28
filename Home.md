@@ -39,11 +39,21 @@ Note: Manuals prepared by [Benoit Gaudou](https://github.com/benoitgaudou) and G
 | [ Initializing Agents] |  
 
 
-### TOC - Git commands
+## TOC - Git commands
+
+### Step 1: General GIT commands 
 
 + to clone a github repo
 
  `git clone webadress.git`
+
++ to find out what is happening 
+
+`git status` 
+
+`git log`
+
+### Step 2: add your changes or new files
 
 + to add a file to your local git repo
 
@@ -53,23 +63,34 @@ Note: Manuals prepared by [Benoit Gaudou](https://github.com/benoitgaudou) and G
 
 ` git add folderName`
 
-+ to add all files/ all changes to local git repo
++ to add all files and all changes to local git repo (local = your computer) 
 
 ` git add . `
+
+### Step 3: commit your changes : it means your are sure to share your model to GitHub, but not sending to GitHub yet
 
 + to commit to local git repo
 
 ` git commit -m " message" `
 
-+ to push, origin refers to remote github repo, then followed by your branch on github 
+### Step 4: push your commit to GitHub
 
-` git push origin github_branchName`
++ to push: origin refers to remote github repo, then followed by your branch on github 
+
+` git push origin your_github_branchName`
+
+current active branch will be pushed to remote branch of same name, example:
+
+` git push origin srirama ` where srirama is a branch on github repo
+
+
+### Branch commands
 
 + to see all branches on remote repo ( = github repo)
 
 ` git branch -r`
 
-+ to see all branches on your local repo
++ to see all branches on your local repo ( = your computer repo )
 
 ` git branch -a`
 
@@ -77,11 +98,11 @@ Note: Manuals prepared by [Benoit Gaudou](https://github.com/benoitgaudou) and G
 
 ` git fetch origin `
 
-+ to (download) a specific branch from remote repo
++ to (download) a specific branch from remote repo to active branch
 
 ` git fetch origin branch-name`
 
-+ if you do not have the branch in your local repo: first fetch from remote remote_branch to your local_branch (this local_branch will be created);  
++ if you do not have the (same_name) branch in your local repo, then first fetch from remote remote_branch to your local_branch (this local_branch will be created) using the following command 
 
 ` git fetch remote remote_branch:local_branch`
 
@@ -89,17 +110,11 @@ Note: Manuals prepared by [Benoit Gaudou](https://github.com/benoitgaudou) and G
 
 ` git checkout local_branch`
 
-### Push commands ( to send changes to github )
 
-+ push to a specific branch on the remote. current branch will be pushed to remote branch of same name.
+### getting a single file from repo_branch or local_branch into your "active" branch
 
-` git push  REMOTENAME BRANCHNAME` or
-
-` git push origin srirama ` where srirama is a branch on github repo
-
-### getting a single file from repo_branch or local_branch into your active branch
-
-+ to get a specific file from another *(remote)* branch, the -- means: what follows is a file and not a folder
++ to get a specific file from another *(remote)* branch, 
+the -- means: what follows is a file and not a folder
 
 ` git checkout origin/source_branch -- path/to/fileName.extension`
 
