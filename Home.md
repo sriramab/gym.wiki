@@ -80,6 +80,9 @@ In short: add -> commit -> pull -> (resolve conflicts) -> push
 
 ` git pull origin branchName ` 
 
+### Step 4.5 Resolve conflicts 
+At this point you may have conflicts, it will be reported to you. resolve them (= meaning make corrections ). Then you do add -> commit ->  push (see step 5 for push)
+
 
 ### Step 5: push your commit to GitHub (now you are sending to GitHub)
 
