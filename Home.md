@@ -73,7 +73,13 @@ Note: Manuals prepared by [Benoit Gaudou](https://github.com/benoitgaudou) and G
 
 ` git commit -m " message" `
 
-### Step 4: push your commit to GitHub (now you are sending to GitHub)
+
+### Step 4: pull latest from github before you push. This downloads changes AND also merges into your current branch
+
+` git pull origin branchName ` 
+
+
+### Step 5: push your commit to GitHub (now you are sending to GitHub)
 
 + to push: origin refers to remote github repo, then followed by your branch on github 
 
