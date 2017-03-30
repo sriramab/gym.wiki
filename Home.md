@@ -41,6 +41,8 @@ Note: Manuals prepared by [Benoit Gaudou](https://github.com/benoitgaudou) and G
 
 ## TOC - Git commands
 
+In short: add -> commit -> pull -> (resolve conflicts) -> push
+
 ### Step 1: General GIT commands 
 
 + to clone a github repo
