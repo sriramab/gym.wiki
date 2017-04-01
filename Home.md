@@ -137,12 +137,12 @@ current active branch will be pushed to remote branch of same name, example:
 
 ### fetch or pull?
 
-pull = fetch + merge 
+`pull = fetch + merge `
 
 where: 
 
-fetch = a ghost image/ mirror-copy of your online repo, your working-copy is not affected. 
-merge = get differences from online-image or local ghost-image. Put them into your working-copy. Working-copy is affected
+`fetch` = creates a ghost image/ mirror-copy of your online repo on your computer, your working-copy is not affected. 
+`merge` = gets differences from online-image or local ghost-image. Puts them into your working-copy. Working-copy is affected. you get conflicts if any. 
 
 ### getting a single file from repo_branch or local_branch into your "active" branch
 
