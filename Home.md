@@ -140,6 +140,7 @@ current active branch will be pushed to remote branch of same name, example:
 pull = fetch + merge 
 
 where: 
+
 fetch = a ghost image/ mirror-copy of your online repo, your working-copy is not affected. 
 merge = get differences from online-image or local ghost-image. Put them into your working-copy. Working-copy is affected
 
