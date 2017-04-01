@@ -143,7 +143,7 @@ then use checkout to bring from remote_branch to local_branch of the same name (
 
 ### fetch or pull?
 
-> `pull = fetch + merge `
+`pull = fetch + merge `
 
 where: 
 
