@@ -41,19 +41,26 @@ Note: Manuals prepared by [Benoit Gaudou](https://github.com/benoitgaudou) and G
 
 ## TOC - Git commands
 
-In short: add -> commit -> pull -> (resolve conflicts) -> push
 
-### Step 1: General GIT commands 
+In short: create repo -> add -> commit -> pull -> (resolve conflicts) -> push
+
+
+
+
+### Step 1: If you started/ created your repo first on GitHub, bring it to your computer by cloning:
 
 + to clone a github repo
 
- `git clone webadress.git`
+ `git clone webaddress.git`
 
-+ to find out what is happening 
+                                          OR
 
-`git status` 
+### Step 1: If you started/ created your repo first on your computer, send it to github by adding a remote:
 
-`git log`
++ to add a repo to github
+
+`git remote add origin webaddress.git`
+
 
 ### Step 2: add your changes or new files
 
@@ -95,7 +102,13 @@ current active branch will be pushed to remote branch of same name, example:
 ` git push origin srirama ` where srirama is a branch on github repo
 
 
-### Branch commands
+### Useful commands
+
++ to find out what is happening 
+
+`git status` 
+
+`git log`
 
 + to see all branches on remote repo ( = github repo)
 
@@ -105,11 +118,11 @@ current active branch will be pushed to remote branch of same name, example:
 
 ` git branch -a`
 
-+ to checkout all branches on the remote repo
++ to (download) checkout all branches on the remote repo
 
 ` git fetch origin `
 
-+ to (download) a specific branch from remote repo to active branch
++ to (download) checkout a specific branch from remote repo to active branch
 
 ` git fetch origin branch-name`
 
@@ -121,6 +134,14 @@ current active branch will be pushed to remote branch of same name, example:
 
 ` git checkout local_branch`
 
+
+### fetch or pull?
+
+pull = fetch + merge 
+
+where: 
+fetch = a ghost image/ mirror-copy of your online repo, your working-copy is not affected. 
+merge = get differences from online-image or local ghost-image. Put them into your working-copy. Working-copy is affected
 
 ### getting a single file from repo_branch or local_branch into your "active" branch
 
