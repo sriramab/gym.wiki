@@ -142,6 +142,7 @@ current active branch will be pushed to remote branch of same name, example:
 where: 
 
 `fetch` = creates a ghost image/ mirror-copy of your online repo on your computer, your working-copy is not affected. 
+
 `merge` = gets differences from online-image or local ghost-image. Puts them into your working-copy. Working-copy is affected. you get conflicts if any. 
 
 ### getting a single file from repo_branch or local_branch into your "active" branch
