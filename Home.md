@@ -104,9 +104,15 @@ current active branch will be pushed to remote branch of same name, example:
 
 ### Useful commands
 
-+ to find out what is happening 
++ to quit a long list 
+
+`q`
+
++ to find out what is status of the files and the repository in general
 
 `git status` 
+
++ to get a list of changes made 
 
 `git log`
 
