@@ -104,13 +104,13 @@ current active branch will be pushed to remote branch of same name, example:
 
 ### Useful commands
 
-> to quit a long list 
+to quit a long list 
 
-`q`
+> `q`
 
-> to find out what is status of the files and the repository in general
+to find out what is status of the files and the repository in general
 
-`git status` 
+> `git status` 
 
 + to get a list of changes made 
 
