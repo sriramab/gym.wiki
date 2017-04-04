@@ -1,6 +1,11 @@
+TOC
+
+1. [Git Workflow]()
+2. [Git Branch commands]()
 
 
-## TOC - Git commands
+
+## Git Workflow in 5 steps
 
 
 In short: create repo -> add -> commit -> pull -> (resolve conflicts) -> push
@@ -122,3 +127,17 @@ the -- means: what follows is a file and not a folder
 to get a specific file from another branch "locally":
 
 > ` git checkout branchName --  path/to/fileName.extension`
+
+## Git Branch commands
+
+to rename an active branch (also called working-branch)
+
+> git branch -m new-name
+
+to rename non-active branch
+
+> git branch -m oldNname newName
+
+delete a branch on remote, and push a new local branch
+
+> git push origin :old-name new-name
