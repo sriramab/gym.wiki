@@ -1,7 +1,7 @@
 TOC
 
-1. [Git Workflow]()
-2. [Git Branch commands]()
+1. [Git Workflow](https://github.com/sriramab/gym/wiki/GIT-Commands#git-workflow-in-5-steps)
+2. [Git Branch commands](https://github.com/sriramab/gym/wiki/GIT-Commands#git-branch-commands)
 
 
 
