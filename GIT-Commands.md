@@ -106,7 +106,7 @@ then use checkout to bring from remote_branch to local_branch of the same name (
 
 > ` git checkout local_branch`
 
-
+---
 ### fetch or pull?
 
 `pull = fetch + merge `
@@ -117,6 +117,7 @@ where:
 
 `merge` = gets differences from online-image or local ghost-image. Puts them into your working-copy. Working-copy is affected. you get conflicts if any. 
 
+---
 ### getting a single file from repo_branch or local_branch into your "active" branch
 
 to get a specific file from another *(remote)* branch, 
@@ -128,6 +129,7 @@ to get a specific file from another branch "locally":
 
 > ` git checkout branchName --  path/to/fileName.extension`
 
+---
 ## Git Branch commands
 
 to rename an active branch (also called working-branch)
