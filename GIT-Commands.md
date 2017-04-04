@@ -4,6 +4,7 @@ TOC
 2. [Git Branch commands](https://github.com/sriramab/gym/wiki/GIT-Commands#git-branch-commands)
 3. [Useful commands](https://github.com/sriramab/gym/wiki/GIT-Commands#useful-commands)
 4. [Fetch or Pull](https://github.com/sriramab/gym/wiki/GIT-Commands#fetch-or-pull)
+5. [Managing Conflicts](https://github.com/sriramab/gym/wiki/GIT-Commands#managing-conflicts)
 
 
 
@@ -145,3 +146,7 @@ to rename non-active branch
 delete a branch on remote, and push a new local branch
 
 > git push origin :old-name new-name
+
+# Managing Conflicts
+
+[Excellent discussion](http://stackoverflow.com/questions/161813/how-to-resolve-merge-conflicts-in-git)
