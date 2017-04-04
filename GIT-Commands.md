@@ -7,7 +7,7 @@ TOC
 
 
 
-## Git Workflow in 5 steps
+# Git Workflow in 5 steps
 
 
 In short: create repo -> add -> commit -> pull -> (resolve conflicts) -> push
@@ -70,7 +70,7 @@ current active branch will be pushed to remote branch of same name, example:
 > ` git push origin srirama ` where srirama is a branch on github repo
 
 
-### Useful commands
+# Useful commands
 
 to quit a long list 
 
@@ -109,7 +109,7 @@ then use checkout to bring from remote_branch to local_branch of the same name (
 > ` git checkout local_branch`
 
 ---
-### fetch or pull?
+# fetch or pull?
 
 `pull = fetch + merge `
 
@@ -120,7 +120,7 @@ where:
 `merge` = gets differences from online-image or local ghost-image. Puts them into your working-copy. Working-copy is affected. you get conflicts if any. 
 
 ---
-### getting a single file from repo_branch or local_branch into your "active" branch
+## getting a single file from repo_branch or local_branch into your "active" branch
 
 to get a specific file from another *(remote)* branch, 
 the -- means: what follows is a file and not a folder
@@ -132,7 +132,7 @@ to get a specific file from another branch "locally":
 > ` git checkout branchName --  path/to/fileName.extension`
 
 ---
-## Git Branch commands
+# Git Branch commands
 
 to rename an active branch (also called working-branch)
 
