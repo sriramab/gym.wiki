@@ -3,7 +3,7 @@ TOC
 1. [Git Workflow](https://github.com/sriramab/gym/wiki/GIT-Commands#git-workflow-in-5-steps)
 2. [Git Branch commands](https://github.com/sriramab/gym/wiki/GIT-Commands#git-branch-commands)
 3. [Useful commands](https://github.com/sriramab/gym/wiki/GIT-Commands#useful-commands)
-4. [Fetch or Pull](https://github.com/sriramab/gym/wiki/GIT-Commands#fetch-or-pull-?)
+4. [Fetch or Pull](https://github.com/sriramab/gym/wiki/GIT-Commands#fetch-or-pull?)
 
 
 
