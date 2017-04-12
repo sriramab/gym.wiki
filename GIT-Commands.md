@@ -150,3 +150,7 @@ delete a branch on remote, and push a new local branch
 # Managing Conflicts
 
 [Excellent discussion](http://stackoverflow.com/questions/161813/how-to-resolve-merge-conflicts-in-git)
+
+## Configure a visual tool to manage conflicts
+
+[difftool] (http://twobitlabs.com/2011/08/install-diffmerge-git-mac-os-x/)
