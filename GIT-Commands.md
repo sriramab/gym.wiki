@@ -153,4 +153,4 @@ delete a branch on remote, and push a new local branch
 
 ## Configure a visual tool to manage conflicts
 
-[difftool] (http://twobitlabs.com/2011/08/install-diffmerge-git-mac-os-x/)
+[difftool](http://twobitlabs.com/2011/08/install-diffmerge-git-mac-os-x/)
