@@ -5,6 +5,7 @@ TOC
 3. [Useful commands](https://github.com/sriramab/gym/wiki/GIT-Commands#useful-commands)
 4. [Fetch or Pull](https://github.com/sriramab/gym/wiki/GIT-Commands#fetch-or-pull)
 5. [Managing Conflicts](https://github.com/sriramab/gym/wiki/GIT-Commands#managing-conflicts)
+6. [Correcting mistakes](https://github.com/sriramab/gym/wiki/GIT-Commands#managing-conflicts)
 
 
 
@@ -154,3 +155,15 @@ delete a branch on remote, and push a new local branch
 ## Configure a visual tool to manage conflicts
 
 [difftool](http://twobitlabs.com/2011/08/install-diffmerge-git-mac-os-x/)
+
+# Correcting Mistakes
+
+## have you added a file by mistake ?
+
+you can undo "git add" of one file by 
+
+> git reset <fileName.ext>
+
+you can undo "git add" of all files by 
+
+> git reset 
