@@ -167,3 +167,7 @@ you can undo "git add" of one file by
 you can undo "git add" of all files by 
 
 > git reset 
+
+## did you make mistakes with your commit?
+
+follow this [excellent discussion](https://stackoverflow.com/questions/927358/how-to-undo-last-commits-in-git)
