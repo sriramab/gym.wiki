@@ -42,7 +42,11 @@ to add a folder to your local git repo
 
 > ` git add folderName`
 
-to add all files and all changes to local git repo (local = your computer) 
+to add all files and all changes in current directory to local git repo (local = your computer) 
+
+> ` git add -A `
+
+to add all files and all changes in current directory and sub-directories to local git repo (local = your computer) 
 
 > ` git add . `
 
