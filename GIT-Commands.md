@@ -7,6 +7,7 @@ TOC
 5. [Managing Conflicts](https://github.com/sriramab/gym/wiki/GIT-Commands#managing-conflicts)
 6. [Correcting mistakes](https://github.com/sriramab/gym/wiki/GIT-Commands#managing-conflicts)
 7. [updating forked repositories](https://github.com/sriramab/gym/wiki/GIT-Commands#updating-forks)
+8. [handling vim](https://github.com/sriramab/gym/wiki/GIT-Commands#handling-vim)
 
 
 
@@ -196,3 +197,14 @@ git fetch upstream
 
 ```git pull upstream master```
 
+# Handling Vim
+
+Did you accidentally get into vim editor and don't know how to exit?
+
+```
+press "i"
+write your merge message.
+press "esc"
+write ":wq"
+then press enter
+```
