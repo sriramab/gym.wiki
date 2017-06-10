@@ -6,6 +6,7 @@ TOC
 4. [Fetch or Pull](https://github.com/sriramab/gym/wiki/GIT-Commands#fetch-or-pull)
 5. [Managing Conflicts](https://github.com/sriramab/gym/wiki/GIT-Commands#managing-conflicts)
 6. [Correcting mistakes](https://github.com/sriramab/gym/wiki/GIT-Commands#managing-conflicts)
+7. [updating forked repositories](https://github.com/sriramab/gym/wiki/GIT-Commands#managing-conflicts)
 
 
 
@@ -175,3 +176,21 @@ you can undo "git add" of all files by
 ## did you make mistakes with your commit?
 
 follow this [excellent discussion](https://stackoverflow.com/questions/927358/how-to-undo-last-commits-in-git)
+
+## Did you fork a repo and original repo is updated?
+
+1. Clone your fork:
+
+git clone git@github.com:YOUR-USERNAME/YOUR-FORKED-REPO.git
+
+2. Add remote from original repository in your forked repository:
+
+```git
+cd into/cloned/fork-repo
+git remote add upstream git://github.com/ORIGINAL-DEV-USERNAME/REPO-YOU-FORKED-FROM.git
+git fetch upstream
+```
+3. Updating your fork from original repo to keep up with their changes:
+
+git pull upstream master
+
