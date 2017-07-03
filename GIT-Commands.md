@@ -36,7 +36,8 @@ to add a repo to github
 
 ### Step 2: add your changes or new files
 
-to add a file to your local git repo
+
+to add a file to your local git repo, see useful commands also
 
 > ` git add fileName`
 
@@ -79,6 +80,12 @@ current active branch will be pushed to remote branch of same name, example:
 
 
 # Useful commands
+
+to use specific add commands 
+
+> `git add -A` stages All
+> `git add .` stages new and modified, without deleted
+> `git add -u` stages modified and deleted, without new 
 
 to quit a long list 
 
