@@ -84,7 +84,9 @@ current active branch will be pushed to remote branch of same name, example:
 to use specific add commands 
 
 > `git add -A` stages All
+
 > `git add .` stages new and modified, without deleted
+
 > `git add -u` stages modified and deleted, without new 
 
 to quit a long list 
