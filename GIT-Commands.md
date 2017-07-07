@@ -8,6 +8,7 @@ TOC
 6. [Correcting mistakes](https://github.com/sriramab/gym/wiki/GIT-Commands#managing-conflicts)
 7. [updating forked repositories](https://github.com/sriramab/gym/wiki/GIT-Commands#updating-forks)
 8. [handling vim](https://github.com/sriramab/gym/wiki/GIT-Commands#handling-vim)
+9. [merging]
 
 
 
@@ -216,4 +217,26 @@ write your merge message.
 press "esc"
 write ":wq"
 then press enter
+```
+
+
+# Merging
+
+Merging via command line
+If you do not want to use the merge button or an automatic merge cannot be performed, you can perform a manual merge on the command line.
+ 
+
+Step 1: From your project repository, bring in the changes and test.
+
+```
+git fetch origin
+git checkout -b srirama origin/srirama
+git merge master
+```
+Step 2: Merge the changes and update on GitHub.
+
+```
+git checkout master
+git merge --no-ff srirama
+git push origin master
 ```
