@@ -8,7 +8,7 @@ TOC
 6. [Correcting mistakes](https://github.com/sriramab/gym/wiki/GIT-Commands#managing-conflicts)
 7. [updating forked repositories](https://github.com/sriramab/gym/wiki/GIT-Commands#updating-forks)
 8. [handling vim](https://github.com/sriramab/gym/wiki/GIT-Commands#handling-vim)
-9. [merging] (https://github.com/sriramab/gym/wiki/GIT-Commands#merging)
+9. [merging](https://github.com/sriramab/gym/wiki/GIT-Commands#merging)
 
 
 
