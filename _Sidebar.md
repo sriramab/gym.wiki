@@ -11,3 +11,5 @@
 + [Git Cheat Sheet](https://github.com/sriramab/gym/blob/localwiki/git_cheat_sheet.pdf)
 
 + [Git Commands](https://github.com/sriramab/gym/wiki/GIT-Commands)
+
++ [R Markdown](https://github.com/sriramab/gym/wiki/R-Markdown)
