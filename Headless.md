@@ -1,1 +1,1 @@
-# bash or shell, first you need to figure out
+> bash or shell, first you need to figure out
