@@ -15,3 +15,5 @@
 + [R Markdown](https://github.com/sriramab/gym/wiki/R-Markdown)
 
 + [Headless](https://github.com/sriramab/gym/wiki/headless)
+
++ [merge diff](http://github.com/sriramab/gym/wiki/mergediff)
