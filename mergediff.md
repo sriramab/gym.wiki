@@ -1,3 +1,5 @@
+#### Main source https://gist.github.com/tony4d/3454372
+
 ## Download and install p4merge
 
 Download the perforce visual tool suite from here: http://www.perforce.com/perforce/downloads/index.html
