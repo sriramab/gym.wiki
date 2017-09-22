@@ -1,6 +1,6 @@
 > bash or shell, first you need to figure out
 
-Instructions:
+Instructions on bash:
 
 1. First if your project is inside GAMA folder, go into the headless folder in GAMA/contents
 
