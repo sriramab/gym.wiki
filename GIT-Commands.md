@@ -1,5 +1,6 @@
 TOC
 
+0. [Git configuration](https://github.com/sriramab/gym/wiki/GIT-Commands#git-configuration)
 1. [Git Workflow](https://github.com/sriramab/gym/wiki/GIT-Commands#git-workflow-in-5-steps)
 2. [Git Branch commands](https://github.com/sriramab/gym/wiki/GIT-Commands#git-branch-commands)
 3. [Useful commands](https://github.com/sriramab/gym/wiki/GIT-Commands#useful-commands)
@@ -11,6 +12,13 @@ TOC
 9. [merging](https://github.com/sriramab/gym/wiki/GIT-Commands#merging)
 10. [.gitignore](https://github.com/sriramab/gym/wiki/GIT-Commands#ignore)
 
+
+# git configuration
+
+```
+git config --global user.name "Your Name"
+git config --global user.email you@example.com
+```
 
 # Git Workflow in 5 steps
 
