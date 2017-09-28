@@ -9,7 +9,7 @@ TOC
 7. [updating forked repositories](https://github.com/sriramab/gym/wiki/GIT-Commands#updating-forks)
 8. [handling vim](https://github.com/sriramab/gym/wiki/GIT-Commands#handling-vim)
 9. [merging](https://github.com/sriramab/gym/wiki/GIT-Commands#merging)
-
+10. [.gitignore](https://github.com/sriramab/gym/wiki/GIT-Commands#ignore)
 
 
 # Git Workflow in 5 steps
@@ -239,4 +239,12 @@ Step 2: Merge the changes and update on GitHub.
 git checkout master
 git merge --no-ff srirama
 git push origin master
+```
+
+# ignore
+
+If you have already 'mistakenly' committed a file and it keeps showing you the file with a modified status, use the following command to remove it from the cache.
+
+```
+git rm --cached fileName
 ```
