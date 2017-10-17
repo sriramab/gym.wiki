@@ -12,3 +12,10 @@ display Rplot
    image file: "myplot.png" refresh: true;
 }
 ```
+
+#### GAMA/R intermediate users
+
+You need to setup the following:
+
++ Setup path to your R executable, and check that this is indeed accessible to shell/ command prompt/ terminal
++ 
