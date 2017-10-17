@@ -17,3 +17,5 @@
 + [Headless](https://github.com/sriramab/gym/wiki/Headless-in-GAMA)
 
 + [merge diff](http://github.com/sriramab/gym/wiki/mergediff)
+
++ [R into GAMA](http://github.com/sriramab/gym/wiki/rxgama)
