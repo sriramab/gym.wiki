@@ -1,9 +1,9 @@
-#### Getting R/Python/MATLAB plots into GAMA
+## Getting R/Python/MATLAB plots into GAMA
 
 + For those who already use GAMA a lot
 + For beginners and intermediate users of GAMA
 
-#### GAMA Advanced Users
+### GAMA Advanced Users
 
 I am just calling a R/Python/MATLAB plot (image) into GAMA display. 
 ```
@@ -13,10 +13,14 @@ display Rplot
 }
 ```
 
-#### GAMA + R/Python/MATLAB intermediate users
+### GAMA + R/Python/MATLAB intermediate users
 
 You need to setup the following (same for R/Python/MATLAB):
 
 1. Setup path to your R executable, and check that this is indeed accessible to shell/ command prompt/ terminal
 2. Once you have setup R, learn about the command operator in GAMA
-3. Call your R script that saves a plot as an image
+3. Run your GAMA model and Save your results in GAMA as a CSV
+4. Create a R script that analyses this CSV and returns a plot.
+5. Call your R script that returns a plot as an image in (preferably) your workspace(say myplot.png or any other image format, provided you have driver installed)
+6. Now, in GAML, create a `display` block that reads this image.
+7. That is all :)
