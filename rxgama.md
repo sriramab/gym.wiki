@@ -1,11 +1,11 @@
 ## Getting R/Python/MATLAB plots into GAMA
 
 + For those who already use GAMA a lot
-+ For beginners and intermediate users of GAMA
++ For intermediate users of GAMA
 
-### GAMA Advanced Users
+### GAMA + R/Python/MATLAB for Advanced Users
 
-I am just calling a R/Python/MATLAB plot (image) into GAMA display. 
+I think a hint is enough. I am just calling a R/Python/MATLAB plot (image) into GAMA display. 
 ```
 display Rplot
  {
@@ -13,7 +13,7 @@ display Rplot
 }
 ```
 
-### GAMA + R/Python/MATLAB intermediate users
+### GAMA + R/Python/MATLAB for intermediate users
 
 You need to setup the following (same for R/Python/MATLAB):
 
