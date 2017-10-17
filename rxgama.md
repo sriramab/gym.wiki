@@ -23,4 +23,10 @@ You need to setup the following (same for R/Python/MATLAB):
 4. Create a R script that analyses this CSV and returns a plot.
 5. Call your R script that returns a plot as an image in (preferably) your workspace(say myplot.png or any other image format, provided you have driver installed)
 6. Now, in GAML, create a `display` block that reads this image.
+```
+display Rplot
+ {
+   image file: "myplot.png" refresh: true;
+}
+```
 7. That is all :)
