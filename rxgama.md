@@ -1,5 +1,8 @@
 ## Getting R/Python/MATLAB plots into GAMA
 
+
+[![Rplots into GAMA display](http://i.imgur.com/Ot5DWAW.png)](https://youtu.be/cM0c6mkwTV8 "Rplots into GAMA display")
+
 + For those who already use GAMA a lot
 + For intermediate users of GAMA
 
