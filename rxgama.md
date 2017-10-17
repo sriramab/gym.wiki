@@ -1,4 +1,4 @@
-#### Getting R plots into GAMA
+#### Getting R/Python/MATLAB plots into GAMA
 
 + For those who already use GAMA a lot
 + For beginners and intermediate users of GAMA
@@ -13,10 +13,10 @@ display Rplot
 }
 ```
 
-#### GAMA+R/Python/MATLAB intermediate users
+#### GAMA + R/Python/MATLAB intermediate users
 
-You need to setup the following:
+You need to setup the following (same for R/Python/MATLAB):
 
 1. Setup path to your R executable, and check that this is indeed accessible to shell/ command prompt/ terminal
 2. Once you have setup R, learn about the command operator in GAMA
-3. Call your R/Python/MATLAB script that saves a plot as an image
+3. Call your R script that saves a plot as an image
