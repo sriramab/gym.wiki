@@ -45,5 +45,5 @@ Note: Manuals prepared by [Benoit Gaudou](https://github.com/benoitgaudou) and G
 
 ## TOC - Transport 10
 
-|[count](https://github.com/sriramab/gym/wiki/transport/count)|
+|[count](https://github.com/sriramab/gym/wiki/transport)|
 
