@@ -1,3 +1,6 @@
+#### Count
+
+```
 path path_followed <- self goto [target::targetLocation, on::the_graph, return_path:: true];
                 
 list<geometry> segments <- path_followed.segments;
@@ -13,3 +16,4 @@ list<geometry> segments <- path_followed.segments;
                       }
             
             } 
+```
