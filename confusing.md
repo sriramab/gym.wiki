@@ -1,1 +1,1 @@
-# Confusing GAML terminology
+### overlapping, overlaps, partially_overlaps, touches
