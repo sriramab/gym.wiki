@@ -2,8 +2,8 @@
 
 #### returns a list
 
-* overlapping, 
-* agents_overlapping
+* overlapping & agents_overlapping
+* inside & agents_inside
 
 #### returns a boolean
 
