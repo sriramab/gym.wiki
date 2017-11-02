@@ -28,7 +28,7 @@ Note: Manuals prepared by [Benoit Gaudou](https://github.com/benoitgaudou) and G
 | [Reporting Problems](https://github.com/sriramab/gym/wiki/11.-Asking-questions) |   
 
 
-### TOC - GAML 10 
+### TOC - 10 Confusing GAML  
 
 ❗  work in progress    
 | [ Species and Agents] () |  
