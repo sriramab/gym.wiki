@@ -37,7 +37,7 @@ Note: Manuals prepared by [Benoit Gaudou](https://github.com/benoitgaudou) and G
 | [self and myself](https://github.com/sriramab/gym/wiki/7.-self-and-myself) |    
 | [ Display of Species and Agents ] |  
 | [ Initializing Agents] |  
-| [ overlapping, overlaps, partially_overlaps, touches](https://github.com/sriramab/gym/wiki/cbasics) |
+| [ overlapping, overlaps, partially_overlaps, touches](https://github.com/sriramab/gym/wiki/confusing) |
 
 
 ## TOC - Git commands
