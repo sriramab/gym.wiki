@@ -238,7 +238,7 @@ If you do not want to use the merge button or an automatic merge cannot be perfo
 
 Step 1: From your project repository, bring in the changes and test.
 
-```
+```git
 git fetch origin
 git checkout -b srirama origin/srirama
 git merge master
