@@ -12,6 +12,8 @@ TOC
 9. [merging](https://github.com/sriramab/gym/wiki/GIT-Commands#merging)
 10. [.gitignore](https://github.com/sriramab/gym/wiki/GIT-Commands#ignore)
 
+11. [Remove](https://github.com/sriramab/gym/wiki/GIT-Commands#remove)
+
 
 # git configuration
 
@@ -251,8 +253,30 @@ git push origin master
 
 # ignore
 
+
+# remove
+
+### remove from system
+```
+rm path/filename.extension
+```
+
+### remove from git and not from system
+
+```
+git rm path/filename.extension
+```
+
+### removed from system but still in git tree, update your complete git tree
+
+```
+git add -u .
+```
+
+### remove from cache
+
 If you have already 'mistakenly' committed a file and it keeps showing you the file with a modified status, use the following command to remove it from the cache.
 
 ```
-git rm --cached fileName
+git rm --cached fileName.extension
 ```
