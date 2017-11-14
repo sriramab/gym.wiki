@@ -20,4 +20,4 @@
 
 + [R into GAMA](http://github.com/sriramab/gym/wiki/rxgama)
 
-+ [ GAMA Examples](http://github.com/sriramab/gym/wiki/exmaples)
++ [ GAMA Examples](http://github.com/sriramab/gym/wiki/examples)
