@@ -12,7 +12,7 @@ GAMA comes in two versions: developer version and a standalone version. All this
 
 Good luck !
 
-Note: Manuals prepared by [Benoit Gaudou](https://github.com/benoitgaudou) and GAMA Team
+
 
 ### TOC - Basic 10
 
