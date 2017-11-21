@@ -1,6 +1,6 @@
 1. [How to send an agent to a target based on string matching](https://github.com/sriramab/gym/wiki/examples#how-to-send-an-agent-to-a-target-based-on-string-matching)
 2. [How to send an agent to a target and spend some time before leaving the target](https://github.com/sriramab/gym/wiki/examples#how-to-send-an-agent-to-a-target-and-spend-some-time-before-leaving-the-target)
-3. [An example of overlapping](https://github.com/sriramab/gym/wiki/examples#An-example-of-overalapping)
+3. [An example of overlapping](https://github.com/sriramab/gym/wiki/examples#an-example-of-overlapping)
 
 ## How to send an agent to a target based on string matching
 
