@@ -1,5 +1,6 @@
 1. [How to send an agent to a target based on string matching](https://github.com/sriramab/gym/wiki/examples#how-to-send-an-agent-to-a-target-based-on-string-matching)
 2. [How to send an agent to a target and spend some time before leaving the target](https://github.com/sriramab/gym/wiki/examples#how-to-send-an-agent-to-a-target-and-spend-some-time-before-leaving-the-target)
+3. [An example of overlapping](https://github.com/sriramab/gym/wiki/examples#An-example-of-overalapping)
 
 ## How to send an agent to a target based on string matching
 
@@ -178,6 +179,72 @@ experiment shopping{
 			species shops aspect:a;
 			species shoppers aspect:a;
 			species home aspect:a;
+		}
+	}
+}
+```
+
+
+## An example of overlapping
+
+```
+model second
+
+
+global{
+	
+	
+	
+	
+	init{
+		create shop number:10{
+			shape <- square(10);
+		}
+		create tourist number:1{
+			shape <-circle(1);
+			my_shop <- first(shop overlapping self);
+		}
+	}
+}
+
+
+
+
+species shop{
+	aspect a{
+		draw shape color:rgb(#red,0.1);
+		draw name color:#black;
+	}
+}
+
+species tourist skills:[moving]{
+	shop my_shop;
+	bool inside_shop<-false;
+	
+	reflex go_around{
+		do wander speed:10.0;
+		my_shop <- first(shop overlapping self);
+		inside_shop <- !empty(shop overlapping self);
+	}
+	
+	aspect a{
+		if inside_shop{
+			draw shape color:#red;
+		} else{
+			
+		draw shape color:#green;
+		}
+		draw my_shop color:#orange;
+		draw name color:#blue;
+	}
+}
+
+experiment second{
+	float minimum_cycle_duration <- 0.6;
+	output{
+		display first type:java2D{
+			species shop aspect:a;
+			species tourist aspect:a;// position:{0,0,0.3};
 		}
 	}
 }
