@@ -3,7 +3,7 @@
 #### returns a list
 
 * overlapping & agents_overlapping
-* inside & agents_inside
+* [inside](https://github.com/sriramab/gym/wiki/examples#how-to-send-an-agent-to-a-target-and-spend-some-time-before-leaving-the-target) & agents_inside
 
 #### returns a boolean
 
