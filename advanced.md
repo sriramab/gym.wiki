@@ -15,6 +15,8 @@ using topology(my_graph) {
 
 ### Inline looping using `collect`
 
+replace c with your species
+
 ```
         graph g;
         point a;
@@ -23,5 +25,5 @@ using topology(my_graph) {
         using topology(g){
             distance1<-c collect (self distance_to a);
         }
-replace c with your species
+
 ```
