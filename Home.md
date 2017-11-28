@@ -50,6 +50,7 @@ Good luck !
 
 ### Advanced 
 
-[Dates](https://github.com/sriramab/gym/wiki/examples#handling-dates)
+|[Dates](https://github.com/sriramab/gym/wiki/examples#handling-dates)|
 
-[Topology](https://github.com/sriramab/gym/wiki/advanced#topology)
+|[Topology](https://github.com/sriramab/gym/wiki/advanced#topology)|
+|[Advanced looping] (https://github.com/sriramab/gym/wiki/advanced#inline-looping-using-collect) |
