@@ -12,3 +12,16 @@ using topology(my_graph) {
     dist <- (self.location distance_to target.location);
 }
 ```
+
+### Inline looping using `collect`
+
+```
+        graph g;
+        point a;
+        list<agent> c;
+        list distance1;
+        using topology(g){
+            distance1<-c collect (self distance_to a);
+        }
+replace c with your species
+```
