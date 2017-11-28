@@ -1,4 +1,4 @@
-# Topology
+### Topology
 
 ```
 float distance <- distance_to ( agent, agent ) using topology(my_graph);
