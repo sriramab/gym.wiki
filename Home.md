@@ -58,4 +58,4 @@ Good luck !
 ### Advanced Development
 
 |[Creating Plugin](https://github.com/sriramab/gym/wiki/development)|
-|[Creating Tests](https://githube.com/sriramab/gym/wiki/development#tests)|
+|[Creating Tests](https://github.com/sriramab/gym/wiki/development#tests)|
