@@ -1,6 +1,6 @@
 # Developing Plugins
 
-Borrowed from GAMA website
+Borrowed/ copied from GAMA website
 
 
 
