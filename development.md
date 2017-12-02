@@ -226,3 +226,17 @@ The sequel describes how to add a new feature to the update site.
 
 The plug-in is now available as an extension from the GAMA release.
 More details about the update of the GAMA realease are available [on the dedicated page](Updating).
+
+
+## Tests
+
+```
+@doc (
+			value = "Returns the absolute value of the operand (so a positive int or float depending on the type of the operand).",
+			masterDoc = true,
+			usages = { @usage (
+					value = "",
+					examples = { @example (
+							value = "something(1)",
+							equals = "1") }) })
+```
