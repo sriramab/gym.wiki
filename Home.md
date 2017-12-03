@@ -48,14 +48,15 @@ Good luck !
 
 * [count](https://github.com/sriramab/gym/wiki/transport)
 
-### Advanced GAML
+### Advanced GAMA
 
+#### GAML
 * [Dates](https://github.com/sriramab/gym/wiki/examples#handling-dates)
 * [Topology](https://github.com/sriramab/gym/wiki/advanced#topology) 
 * [Advanced looping](https://github.com/sriramab/gym/wiki/advanced#inline-looping-using-collect) 
 
 
-### Advanced Development
+#### Development
 
 * [ Creating Plugin ](https://github.com/sriramab/gym/wiki/development) 
 * [ Creating Tests ](https://github.com/sriramab/gym/wiki/development#tests) 
