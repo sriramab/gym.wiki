@@ -14,7 +14,12 @@ Good luck !
 
 
 
+***
+
 ### TOC - Basic 10
+
+***
+
 
 * [Install ](https://github.com/sriramab/gym/wiki/1.-Install)  
 * [Addons and Github](https://github.com/sriramab/gym/wiki/2.-Addons-&--Github) 
@@ -28,7 +33,11 @@ Good luck !
 * [Reporting Problems](https://github.com/sriramab/gym/wiki/11.-Asking-questions) 
 
 
+***
+
 ### TOC - 10 Confusing GAML  
+
+***
 
 ❗  work in progress    
 * [ Species and Agents] () 
@@ -40,7 +49,11 @@ Good luck !
 * [ overlapping, overlaps, partially_overlaps, touches](https://github.com/sriramab/gym/wiki/confusing) 
 
 
+***
+
 ### TOC - Git commands
+
+***
 
 * [Git Commands](https://github.com/sriramab/gym/wiki/GIT-Commands)
 
