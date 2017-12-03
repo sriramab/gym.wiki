@@ -18,7 +18,7 @@ Good luck !
 
 ### TOC - Basic 10
 
-***
+
 
 
 * [Install ](https://github.com/sriramab/gym/wiki/1.-Install)  
@@ -37,7 +37,7 @@ Good luck !
 
 ### TOC - 10 Confusing GAML  
 
-***
+
 
 ❗  work in progress    
 * [ Species and Agents] () 
@@ -53,13 +53,17 @@ Good luck !
 
 ### TOC - Git commands
 
-***
+
 
 * [Git Commands](https://github.com/sriramab/gym/wiki/GIT-Commands)
+
+***
 
 ### TOC - Transport 10
 
 * [count](https://github.com/sriramab/gym/wiki/transport)
+
+***
 
 ### Advanced GAMA
 
