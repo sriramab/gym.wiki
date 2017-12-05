@@ -178,6 +178,8 @@ delete a branch on remote, and push a new local branch
 
 [Excellent discussion](http://stackoverflow.com/questions/161813/how-to-resolve-merge-conflicts-in-git)
 
+If you have to pull from a remote and you get conflicts or locally modified files, but you still want to pull... use `git stash` and then `pull` and then `git stash pop`. `stash` puts modifications into a temporary buffer. Then you pull. then `git stash pop` puts modifications from temporary buffer back to your branch. You may have to manage the conflicts.
+
 ## Configure a visual tool to manage conflicts
 
 [difftool](http://twobitlabs.com/2011/08/install-diffmerge-git-mac-os-x/)
