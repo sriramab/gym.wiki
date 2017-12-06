@@ -1,7 +1,7 @@
 # Developing Plugins
 
 Borrowed/ copied from GAMA website
-[my first operator]()
+[my first operator](https://github.com/sriramab/gym/wiki/my-first-operator)
 
 
 
