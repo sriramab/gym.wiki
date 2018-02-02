@@ -13,7 +13,7 @@ TOC
 10. [.gitignore](https://github.com/sriramab/gym/wiki/GIT-Commands#ignore)
 
 11. [Remove](https://github.com/sriramab/gym/wiki/GIT-Commands#remove)
-
+12. [Tags](https://github.com/sriramab/gym/wiki/GIT-Commands#tags)
 
 # git configuration
 
@@ -281,4 +281,22 @@ If you have already 'mistakenly' committed a file and it keeps showing you the f
 
 ```
 git rm --cached fileName.extension
+```
+# tags
+
+```git
+
+git tag // list all tags
+
+git tag v1 // give a tag name tag-name
+
+git tag -a v1 -m "first tag" //tag-name annotated 
+
+
+
+git push origin v1 // push with a tag-name
+
+git tag --delete v1  // delete based on tag-name
+
+
 ```
