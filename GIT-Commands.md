@@ -298,5 +298,7 @@ git push origin v1 // push with a tag-name
 
 git tag --delete v1  // delete based on tag-name
 
+git checkout -b <branch name> <tag-name> // this will create a branch from that tagged state
 
+git tag <tag-name> <commit reference 7 digits> // this will add a tag to that  previous commit
 ```
