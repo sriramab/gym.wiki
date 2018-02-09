@@ -5,7 +5,7 @@
 
 ## How to send an agent to a target based on string matching
 
-```
+```php
 /**
 * Name: museum visits
 * Author: skbhamidipati
@@ -72,7 +72,7 @@ experiment museums type: gui {
 
 ## How to send an agent to a target and spend some time before leaving the target
 
-```
+```c#
 /**
 * Name: shoppingTime
 * Author: skbhamidipati
@@ -188,7 +188,7 @@ experiment shopping{
 
 ## An example of overlapping
 
-```
+```c#
 model second
 
 
@@ -253,7 +253,7 @@ experiment second{
 
 ## Handling Dates
 
-```
+```c#
 /**
 * Name: Use of the Date variables
 * Author:  Borrowed from GAMA models, Patrick
