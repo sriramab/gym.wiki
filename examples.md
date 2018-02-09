@@ -72,7 +72,7 @@ experiment museums type: gui {
 
 ## How to send an agent to a target and spend some time before leaving the target
 
-``php
+```php
 /**
 * Name: shoppingTime
 * Author: skbhamidipati
@@ -254,6 +254,7 @@ experiment second{
 ## Handling Dates
 
 ```php
+
 /**
 * Name: Use of the Date variables
 * Author:  Borrowed from GAMA models, Patrick
