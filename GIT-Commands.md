@@ -14,6 +14,7 @@ TOC
 
 11. [Remove](https://github.com/sriramab/gym/wiki/GIT-Commands#remove)
 12. [Tags](https://github.com/sriramab/gym/wiki/GIT-Commands#tags)
+13. [Delete branch](https://github.com/sriramab/gym/wiki/GIT-Commands#delete)
 
 # git configuration
 
@@ -301,4 +302,11 @@ git tag --delete v1  // delete based on tag-name
 git checkout -b <branch name> <tag-name> // this will create a branch from that tagged state
 
 git tag <tag-name> <commit reference 7 digits> // this will add a tag to that  previous commit
+```
+
+# delete
+
+```
+$ git push -d <remote_name> <branch_name>
+$ git branch -d <branch_name>
 ```
