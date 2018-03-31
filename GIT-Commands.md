@@ -175,6 +175,10 @@ delete a branch on remote, and push a new local branch
 
 > git push origin :old-name new-name
 
+send a local branch to remote on github
+
+> git push -u origin local_branch_name
+
 # Managing Conflicts
 
 [Excellent discussion](http://stackoverflow.com/questions/161813/how-to-resolve-merge-conflicts-in-git)
