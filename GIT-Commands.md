@@ -11,11 +11,10 @@ TOC
 8. [handling vim](https://github.com/sriramab/gym/wiki/GIT-Commands#handling-vim)
 9. [merging](https://github.com/sriramab/gym/wiki/GIT-Commands#merging)
 10. [.gitignore](https://github.com/sriramab/gym/wiki/GIT-Commands#ignore)
-
 11. [Remove](https://github.com/sriramab/gym/wiki/GIT-Commands#remove)
 12. [Tags](https://github.com/sriramab/gym/wiki/GIT-Commands#tags)
 13. [Delete branch](https://github.com/sriramab/gym/wiki/GIT-Commands#delete)
-
+13. [Stash](https://github.com/sriramab/gym/wiki/GIT-Commands#stash)
 # git configuration
 
 ```
@@ -314,3 +313,33 @@ git tag <tag-name> <commit reference 7 digits> // this will add a tag to that  p
 $ git push -d <remote_name> <branch_name>
 $ git branch -d <branch_name>
 ```
+# stash
+
+to keep in a buffer temporarily, latest stash is always index {0}, *stash can be transferred across branches*.
+
+```
+$ git stash save "name the buffer like you would for a commit" 
+$ git stash list
+```
+
+to get back buffer - apply - this keeps the stash in memory
+```
+$ git stash apply stash@{0}
+```
+
+to get back buffer - pop - this bring the stash and deletes the stash from memory
+```
+$ git stash pop stash@{0}
+```
+
+to remove these buffer
+```
+$ git stash drop stash@{0}
+```
+
+to remove all stashes at once
+```
+$ git stash clear
+```
+
+
