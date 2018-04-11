@@ -136,6 +136,8 @@ then use checkout to bring from remote_branch to local_branch of the same name (
 
 > ` git checkout local_branch`
 
+> `git push REMOTE --all`
+
 ---
 # fetch or pull?
 
