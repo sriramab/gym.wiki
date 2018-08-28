@@ -58,3 +58,4 @@ map<int,list<int>> m <- [1,1,2,3,3,3,3,4] group_by(each);
 write m.values accumulate(length(each))
 ```
 
+# Lists in GAMA
