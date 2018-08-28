@@ -47,7 +47,7 @@ Good luck !
 * [ Display of Species and Agents ] 
 * [ Initializing Agents] 
 * [ overlapping, overlaps, partially_overlaps, touches](https://github.com/sriramab/gym/wiki/confusing) 
-* [ Maps ]
+* [Maps](https://github.com/sriramab/gym/wiki/maps)
 
 
 ***
