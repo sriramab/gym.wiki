@@ -36,6 +36,7 @@ Here are some examples:
 ```php 		
 write (m.pairs with_max_of(last(each.value))).key;
 ``` 
+- if you want to get a list of agents,  whose values will satisfy a condition
 
 ```php
 map<buildings, int> bm <- [buildings[1]::4, buildings[8]::2, buildings[3]::3];
