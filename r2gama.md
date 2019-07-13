@@ -1,0 +1,48 @@
+# Integrate R with GAMA
+
+#### Connecting to R
+
+To call R in GAMA, you should use the Skill `skills:[RSkill]`. This is can be used in global or with species, wherever skills are applicable. 
+
+#### Starting R
+
+To call R or to start the R console, you should use a GAMA action statement like: `do startR;`. You will notice R starting in GAMA console. 
+
+
+#### Send a command to R
+
+To send a command to R and see its output, you should use the `R_eval` operator in GAMA. `R_eval` accepts a string that is sent to R exactly **as is**. E.g, `R_eval("x<-1")`. This will set `x` to 1 in the active R namespace. To see the result in GAMA console, use the write statement like so: 
+
+```java
+write R_eval("x<-1");
+write R_eval("rnorm(50,0,5)");
+```
+
+#### Assign R return to a GAMA variable
+
+If you just extend the logic of `write`, you can easily figure out that you can assign the `R_eval` to a GAMA variable. E.g,
+
+```r
+a <- R_eval(" rnorm(50,0,5) ");
+```
+
+#### Reading a R script
+
+You must first use the GAMA file object to read in the R script. Then you can use a GAMA loop to read each line from the R script using the `fileObject.contents` syntax. And as you know R_eval can be used to read a R statement, each line of this file can be passed through `R_eval`. 
+
+```r
+file Rcode <- text_file("../includes/rScript.txt");
+
+loop s over:Rcode.contents
+```
+
+
+#### Writing a R Dataframe from GAMA
+
+Since introduction of GAMA 1.8, it is lot easier to write a R data frame from GAMA using the `to_R_dataframe`. This will send the full attribute table of a species to R data frame.
+
+```
+do R_eval("df<-" + to_R_dataframe(species1));
+```
+
+
