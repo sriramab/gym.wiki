@@ -6,7 +6,7 @@ i.e., for non computer-scientists and non-programmers like **Y**ou and **M**e wh
 
 This wiki will contain a list of how-to recipes for [GAMA](http://gama-platform.org/). These few recipes are for getting you started with GAMA in no time.The idea of this wiki is to help non computer scientists quickly develop basic skills in GAMA.
 
-All the recipes, for now, are based on use of GAMA on a Apple macOS computer, but for the basics of GAMA it should not really matter.
+All the recipes, for now, are based on use of GAMA on a Apple macOS computer, but for the basics of GAMA it should not really matter which OS you are using.
 
 GAMA comes in two versions: developer version and a standalone version. All this wiki refers only to the standalone version.
 
