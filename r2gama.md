@@ -18,7 +18,7 @@ and click save.
 
 ***
 
-### II. Using the plugin
+### II. Using the R plugin in your GAMA model
 
 
 #### Connecting to R
