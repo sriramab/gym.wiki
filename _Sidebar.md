@@ -22,6 +22,6 @@
 
 + [R into GAMA - Advanced](http://github.com/sriramab/gym/wiki/rxgama)
 
-+ [R into GAMA Basics](http://github.com/sriramab/gym/wiki/r2gama)
++ [R into GAMA - Basics](http://github.com/sriramab/gym/wiki/r2gama)
 
 + [ GAMA Examples](http://github.com/sriramab/gym/wiki/examples)
