@@ -22,7 +22,7 @@
 
 + [R into GAMA - Advanced](http://github.com/sriramab/gym/wiki/rxgama)
 
-+ [R into GAMA - Basics](https://github.com/sriramab/gym/wiki/Integrate-R-with-GAMA)
++ [R into GAMA - Basics](https://github.com/sriramab/gym/wiki/Integrate-R-into-GAMA)
 
 + [GAMA into R - Basics]()
 
