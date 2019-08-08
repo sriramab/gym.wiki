@@ -24,4 +24,6 @@
 
 + [R into GAMA - Basics](http://github.com/sriramab/gym/wiki/r2gama)
 
++ [GAMA into R - Basics]()
+
 + [ GAMA Examples](http://github.com/sriramab/gym/wiki/examples)
