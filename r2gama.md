@@ -1,5 +1,25 @@
 # Integrate R with GAMA
 
+
+***
+
+### I. Installing the R plugin
+
+
+
+#### Install R on your computer (windows/mac)
+1. Install R and install the package 'rJava'
+2. In gama, Help>Install New Plugin> Work with `http://updates.gama-platform.org/experimental` > RJava 
+3. In gama, Preferences > Data and Operators > Path to JRI > and set it to your R installation `/Library/Frameworks/R.framework/Versions/3.5/Resources/library/rJava/jri` 
+
+
+***
+
+### II. Using the plugin
+
+
+
+
 #### Connecting to R
 
 To call R in GAMA, you should use the Skill `skills:[RSkill]`. This is can be used in global or with species, wherever skills are applicable. 
@@ -18,7 +38,7 @@ write R_eval("x<-1");
 write R_eval("rnorm(50,0,5)");
 ```
 
-#### Assign R return to a GAMA variable
+#### Assign R return value to a GAMA variable
 
 If you just extend the logic of `write`, you can easily figure out that you can assign the `R_eval` to a GAMA variable. E.g,
 
