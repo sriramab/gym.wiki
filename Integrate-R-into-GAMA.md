@@ -13,7 +13,8 @@
 3. Install the package 'rJava' in R.
 4. In gama, Help>Install New Plugin> Work with `http://updates.gama-platform.org/experimental` > RJava 
 and follow the instructions.
-5. In gama, Preferences > Data and Operators > Path to JRI > and set it to your R installation `/Library/Frameworks/R.framework/Versions/3.5/Resources/library/rJava/jri/libjri.jnilib` 
+5. In gama, Preferences > Data and Operators > Path to JRI > and set it to your R installation `/Library/Frameworks/R.framework/Versions/3.5/Resources/library/rJava/jri/libjri.jnilib` (mac)
+and in windows, you can set it to R installation folder/library/rJava/libjri.jnlib
 and click save.
 
 ***
