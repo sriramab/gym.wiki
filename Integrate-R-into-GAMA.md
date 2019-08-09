@@ -8,18 +8,19 @@
 
 
 #### Install R on your computer (windows/mac)
-1. Install R.
-2. Follow any online tutorial to setup R_HOME variable on your computer to your installed version of R.
-3. Install the package 'rJava' in R.
-4. In gama, Help>Install New Plugin> Work with `http://updates.gama-platform.org/experimental` > RJava 
+* Install R.
+* Follow any online tutorial to setup R_HOME variable on your computer to your installed version of R.
+* Install the package 'rJava' in R.
+* In gama, Help>Install New Plugin> Work with `http://updates.gama-platform.org/experimental` and select RJava 
 and follow the instructions.
-5. In gama, Preferences > Data and Operators > Path to JRI > and set it to your R installation 
+* In gama, Preferences > Data and Operators > Path to JRI > and set it to your R installation 
 
-* * in macOS
-`/Library/Frameworks/R.framework/Versions/3.5/Resources/library/rJava/jri/libjri.jnilib` 
+  * in macOS
 
-* * and in windows
-`R installation folder/library/rJava/jri/libjri.jnlib`
+    * `/Library/Frameworks/R.framework/Versions/3.5/Resources/library/rJava/jri/libjri.jnilib` 
+
+  * and in windows
+    * `R installation folder/library/rJava/jri/libjri.jnlib`
 and click save.
 
 ***
