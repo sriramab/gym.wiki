@@ -26,4 +26,6 @@
 
 + [GAMA into R - Basics]()
 
++ [GAMA_Command to R](https://github.com/sriramab/gym/wiki/r_gama_command)
+
 + [ GAMA Examples](http://github.com/sriramab/gym/wiki/examples)
