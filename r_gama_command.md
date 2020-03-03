@@ -17,7 +17,7 @@ In Windows as follows
 * Click “New”, and add the folder address for R to there (C:\Program Files\R\R-3.3.2\bin\x86)
 
 
-### Step 2: Prepare your R script
+### Step 2: Prepare your R script: my_script.R
 Here I show an example of box plots
 
 ```r
