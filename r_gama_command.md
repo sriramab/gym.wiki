@@ -34,7 +34,7 @@ boxplot(mpg~cyl,data=mtcars, main="Car Milage Data",
 ```
 
 
-### Step 3: Call my_script.R from GAMA
+### Step 3: Call `my_script.R` from GAMA
 ```vbnet
 write command("Rscript path_to_script/my_script.R &");
 ```
