@@ -1,7 +1,12 @@
 # How to use command operator in GAMA 
 
-## use case: R plots
+## use case: R plots 
+> **(same applies for python, matlab, julia, any language that support command line)**
 
+## In Summary:
+ - Have a `GAML_model` ready that gives out csv output.
+- Have a `R_script` that analyses csv from `GAML_model`.
+- Call the `R_script` from `GAML_model`.
 
 ### Step 0: Preparation in GAMA
 
