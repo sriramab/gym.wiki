@@ -74,3 +74,66 @@ do R_eval("df<-" + to_R_dataframe(species1));
 ```
 
 
+## UPDATE 19 AUGUST 2020
+
+1. Go to ~/Library/LaunchAgents/ (for the current user, note that this folder is a
+hidden folder) or in /Library/LaunchAgents/ (for all users) 
+2. Create a file named  environment.plist and containing the line to launch:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "
+http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+
+<plist version="1.0">
+
+<dict>
+
+  <key>Label</key>
+
+  <string>my.startup</string>
+
+  <key>ProgramArguments</key>
+
+  <array>
+
+    <string>sh</string>
+
+    <string>-c</string>
+
+    <string>
+
+    launchctl setenv R_HOME /Library/Frameworks/R.framework/Resources/
+
+    </string>
+
+  </array>
+
+  <key>RunAtLoad</key>
+
+  <true/>
+
+</dict>
+
+</plist>
+```
+
+
+3. To activate the environment.plist (assuming you named it environment.plist), run
+```bash
+launchctl load ~/Library/LaunchAgents/environment.plist
+launchctl start ~/Library/LaunchAgents/environment.plist
+```
+
+If it is already loaded and you have modified the plist file, see your updates by running:
+
+```bash
+launchctl stop ~/Library/LaunchAgents/environment.plist
+launchctl unload ~/Library/LaunchAgents/environment.plist
+launchctl load ~/Library/LaunchAgents/environment.plist
+launchctl start ~/Library/LaunchAgents/environment.plist
+
+```
+
+extra information on [environment.plist](https://support.shotgunsoftware.com/hc/en-us/articles/219042108-Setting-global-environment-variables-on-OS-X)
